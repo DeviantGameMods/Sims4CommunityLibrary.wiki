@@ -10,7 +10,7 @@ from example_mod.mod_info import ModInfo
 from sims4communitylib.utils.common_log_registry import CommonLogRegistry
 
 # Use the Mod Info of your own Mod here!
-example_log: CommonLog = CommonLogRegistry.get().register_log(ModInfo.get_identity(), 'example_logger_of_logs')
+example_log: CommonLog = CommonLogRegistry().register_log(ModInfo.get_identity(), 'example_logger_of_logs')
 ```
 
 Let's break this down:
@@ -31,7 +31,7 @@ Once you've created a logger, you can then invoke various functions on it. (For 
 from example_mod.mod_info import ModInfo
 from sims4communitylib.utils.common_log_registry import CommonLogRegistry
 
-example_log: CommonLog = CommonLogRegistry.get().register_log(ModInfo.get_identity(), 'example_logger_of_logs')
+example_log: CommonLog = CommonLogRegistry().register_log(ModInfo.get_identity(), 'example_logger_of_logs')
 example_log.debug('I am a message, fear {}!'.format('me'))
 ```
 
@@ -43,7 +43,7 @@ An interesting thing you can do with `enable` and `disable` is to only enable it
 from example_mod.mod_info import ModInfo
 from sims4communitylib.utils.common_log_registry import CommonLogRegistry
 
-example_log: CommonLog = CommonLogRegistry.get().register_log(ModInfo.get_identity(), 'example_logger_of_logs')
+example_log: CommonLog = CommonLogRegistry().register_log(ModInfo.get_identity(), 'example_logger_of_logs')
 example_log.debug('I am a message, fear {}!'.format('me'))
 example_log.enable()
 example_log.debug('I am message number 2!')
